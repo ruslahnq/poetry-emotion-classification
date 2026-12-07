@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# GloVe embeddings (large; download with training/download_glove.sh)
+glove*.txt
+glove*.zip
+
+# Training outputs. Only the main model's seed-42 checkpoint may be committed (demo.py, heatmaps.py).
+training/checkpoints/*
+!training/checkpoints/bilstm_clean+extra_plain_tuned_seed42.pt
+training/results/
+evaluation/output/
+logs/
+
+# Old CSV copies of the parquet files (no longer written by the scripts)
+dataset_analysis/data/english_combined.csv
+preprocessing/*/output/clean.csv
+preprocessing/*/output/train_extra.csv
+preprocessing/*/output/train.csv
+preprocessing/*/output/val.csv
+preprocessing/*/output/test.csv

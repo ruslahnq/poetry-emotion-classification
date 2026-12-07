@@ -1,0 +1,6 @@
+{
+  "lr": 0.003,
+  "dropout": 0.3,
+  "hidden_size": 128,
+  "weight_decay": 0.0001
+}
