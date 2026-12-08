@@ -1,0 +1,13 @@
+Macro-F1 (mean over seeds):
+                                             val_macro_f1  test_all_macro_f1  test_all_accuracy  test_perc_macro_f1  test_perc_accuracy  test_mteb_macro_f1  test_mteb_accuracy
+config                                                                                                                                                                         
+baseline_clean+extra_plain_tuned                    0.315              0.314              0.484               0.252               0.422               0.326               0.516
+bilstm_clean+extra_plain_tuned                      0.423              0.363              0.475               0.428               0.469               0.290               0.479
+bilstm_no_line_bias_clean+extra_plain_tuned         0.398              0.415              0.528               0.416               0.495               0.375               0.545
+bilstm_clean+extra_weighted_tuned                   0.388              0.401              0.485               0.378               0.422               0.383               0.518
+bilstm_clean_plain_tuned                            0.382              0.359              0.488               0.339               0.426               0.322               0.520
+bilstm_mean_clean+extra_plain_tuned                 0.361              0.345              0.493               0.321               0.462               0.346               0.509
+majority_class                                        NaN              0.049              0.280               0.041               0.228               0.052               0.308
+bilstm_no_line_bias_clean+extra_plain_tuned - bilstm_clean+extra_plain_tuned: 95% interval [0.007, 0.095]
+bilstm_no_line_bias_clean+extra_plain_tuned - baseline_clean+extra_plain_tuned: 95% interval [0.012, 0.174]
+Wrote summary, per-class F1, confusion matrices and bootstrap to evaluation/output

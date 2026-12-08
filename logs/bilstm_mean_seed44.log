@@ -1,0 +1,25 @@
+Run bilstm_mean_clean+extra_plain_tuned_seed44 on cuda, hparams {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0001}
+train 1693, val 295, test 296 poems; vocabulary 23758 words
+GloVe: found 19171 of 23756 vocabulary words (80.7%)
+trainable weights: 441,481
+epoch  1  train loss 1.939  val macro-F1 0.125
+epoch  2  train loss 1.838  val macro-F1 0.205
+epoch  3  train loss 1.729  val macro-F1 0.218
+epoch  4  train loss 1.624  val macro-F1 0.224
+epoch  5  train loss 1.521  val macro-F1 0.196
+epoch  6  train loss 1.431  val macro-F1 0.284
+epoch  7  train loss 1.353  val macro-F1 0.257
+epoch  8  train loss 1.324  val macro-F1 0.326
+epoch  9  train loss 1.220  val macro-F1 0.388
+epoch 10  train loss 1.141  val macro-F1 0.314
+epoch 11  train loss 1.032  val macro-F1 0.298
+epoch 12  train loss 0.967  val macro-F1 0.328
+epoch 13  train loss 0.929  val macro-F1 0.309
+epoch 14  train loss 0.858  val macro-F1 0.315
+Early stopping: no val improvement for 5 epochs
+
+Best epoch 9 (val macro-F1 0.388)
+test_all   macro-F1 0.349  accuracy 0.497
+test_perc  macro-F1 0.265  accuracy 0.396
+test_mteb  macro-F1 0.394  accuracy 0.549
+Saved bilstm_mean_clean+extra_plain_tuned_seed44.pt, bilstm_mean_clean+extra_plain_tuned_seed44.json and bilstm_mean_clean+extra_plain_tuned_seed44_test_predictions.csv

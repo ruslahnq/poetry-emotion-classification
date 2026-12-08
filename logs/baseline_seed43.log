@@ -1,0 +1,28 @@
+Run baseline_clean+extra_plain_tuned_seed43 on cuda, hparams {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 256, 'weight_decay': 0.0}
+train 1693, val 295, test 296 poems; vocabulary 23758 words
+GloVe: found 19171 of 23756 vocabulary words (80.7%)
+trainable weights: 79,369
+epoch  1  train loss 1.936  val macro-F1 0.110
+epoch  2  train loss 1.835  val macro-F1 0.152
+epoch  3  train loss 1.761  val macro-F1 0.176
+epoch  4  train loss 1.720  val macro-F1 0.167
+epoch  5  train loss 1.680  val macro-F1 0.213
+epoch  6  train loss 1.637  val macro-F1 0.217
+epoch  7  train loss 1.625  val macro-F1 0.236
+epoch  8  train loss 1.610  val macro-F1 0.267
+epoch  9  train loss 1.601  val macro-F1 0.270
+epoch 10  train loss 1.565  val macro-F1 0.253
+epoch 11  train loss 1.558  val macro-F1 0.268
+epoch 12  train loss 1.531  val macro-F1 0.288
+epoch 13  train loss 1.534  val macro-F1 0.253
+epoch 14  train loss 1.538  val macro-F1 0.280
+epoch 15  train loss 1.491  val macro-F1 0.262
+epoch 16  train loss 1.476  val macro-F1 0.275
+epoch 17  train loss 1.486  val macro-F1 0.281
+Early stopping: no val improvement for 5 epochs
+
+Best epoch 12 (val macro-F1 0.288)
+test_all   macro-F1 0.343  accuracy 0.493
+test_perc  macro-F1 0.262  accuracy 0.416
+test_mteb  macro-F1 0.359  accuracy 0.533
+Saved baseline_clean+extra_plain_tuned_seed43.pt, baseline_clean+extra_plain_tuned_seed43.json and baseline_clean+extra_plain_tuned_seed43_test_predictions.csv

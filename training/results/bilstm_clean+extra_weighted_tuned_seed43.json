@@ -1,0 +1,18 @@
+{
+  "run": "bilstm_clean+extra_weighted_tuned_seed43",
+  "best_epoch": 13,
+  "val_macro_f1": 0.40972200815503723,
+  "glove_coverage": 0.8069961272941573,
+  "test_all": {
+    "macro_f1": 0.3946509603046148,
+    "accuracy": 0.46959459459459457
+  },
+  "test_perc": {
+    "macro_f1": 0.3951530612244898,
+    "accuracy": 0.44554455445544555
+  },
+  "test_mteb": {
+    "macro_f1": 0.35961342183515266,
+    "accuracy": 0.48205128205128206
+  }
+}

@@ -1,0 +1,3 @@
+model_a,model_b,ci_low,ci_high
+bilstm_no_line_bias_clean+extra_plain_tuned,bilstm_clean+extra_plain_tuned,0.006902150446715846,0.09540321443655929
+bilstm_no_line_bias_clean+extra_plain_tuned,baseline_clean+extra_plain_tuned,0.012447151803968111,0.17392046086352683

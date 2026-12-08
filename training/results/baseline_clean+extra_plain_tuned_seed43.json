@@ -1,0 +1,18 @@
+{
+  "run": "baseline_clean+extra_plain_tuned_seed43",
+  "best_epoch": 12,
+  "val_macro_f1": 0.2882153221951311,
+  "glove_coverage": 0.8069961272941573,
+  "test_all": {
+    "macro_f1": 0.34253858838299595,
+    "accuracy": 0.49324324324324326
+  },
+  "test_perc": {
+    "macro_f1": 0.2619169291401227,
+    "accuracy": 0.4158415841584158
+  },
+  "test_mteb": {
+    "macro_f1": 0.35876266072344504,
+    "accuracy": 0.5333333333333333
+  }
+}

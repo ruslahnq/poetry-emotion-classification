@@ -1,0 +1,618 @@
+GloVe: found 19171 of 23756 vocabulary words (80.7%)
+
+[1/24] bilstm {'lr': 0.001, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 1.963  val macro-F1 0.048
+epoch  2  train loss 1.887  val macro-F1 0.183
+epoch  3  train loss 1.779  val macro-F1 0.135
+epoch  4  train loss 1.707  val macro-F1 0.247
+epoch  5  train loss 1.609  val macro-F1 0.221
+epoch  6  train loss 1.552  val macro-F1 0.221
+epoch  7  train loss 1.453  val macro-F1 0.269
+epoch  8  train loss 1.402  val macro-F1 0.274
+epoch  9  train loss 1.379  val macro-F1 0.320
+epoch 10  train loss 1.344  val macro-F1 0.286
+epoch 11  train loss 1.259  val macro-F1 0.291
+epoch 12  train loss 1.210  val macro-F1 0.341
+epoch 13  train loss 1.165  val macro-F1 0.375
+epoch 14  train loss 1.135  val macro-F1 0.361
+epoch 15  train loss 1.043  val macro-F1 0.352
+epoch 16  train loss 1.000  val macro-F1 0.383
+epoch 17  train loss 0.940  val macro-F1 0.356
+epoch 18  train loss 0.890  val macro-F1 0.353
+epoch 19  train loss 0.816  val macro-F1 0.342
+epoch 20  train loss 0.839  val macro-F1 0.342
+epoch 21  train loss 0.742  val macro-F1 0.369
+Early stopping: no val improvement for 5 epochs
+
+[2/24] bilstm {'lr': 0.001, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 1.963  val macro-F1 0.046
+epoch  2  train loss 1.888  val macro-F1 0.184
+epoch  3  train loss 1.779  val macro-F1 0.131
+epoch  4  train loss 1.715  val macro-F1 0.187
+epoch  5  train loss 1.609  val macro-F1 0.214
+epoch  6  train loss 1.558  val macro-F1 0.226
+epoch  7  train loss 1.475  val macro-F1 0.273
+epoch  8  train loss 1.412  val macro-F1 0.274
+epoch  9  train loss 1.384  val macro-F1 0.262
+epoch 10  train loss 1.370  val macro-F1 0.277
+epoch 11  train loss 1.280  val macro-F1 0.290
+epoch 12  train loss 1.227  val macro-F1 0.394
+epoch 13  train loss 1.204  val macro-F1 0.339
+epoch 14  train loss 1.150  val macro-F1 0.387
+epoch 15  train loss 1.081  val macro-F1 0.366
+epoch 16  train loss 1.024  val macro-F1 0.356
+epoch 17  train loss 0.995  val macro-F1 0.338
+Early stopping: no val improvement for 5 epochs
+
+[3/24] bilstm {'lr': 0.001, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 1.981  val macro-F1 0.042
+epoch  2  train loss 1.911  val macro-F1 0.130
+epoch  3  train loss 1.832  val macro-F1 0.180
+epoch  4  train loss 1.756  val macro-F1 0.201
+epoch  5  train loss 1.687  val macro-F1 0.213
+epoch  6  train loss 1.630  val macro-F1 0.246
+epoch  7  train loss 1.571  val macro-F1 0.227
+epoch  8  train loss 1.488  val macro-F1 0.240
+epoch  9  train loss 1.446  val macro-F1 0.242
+epoch 10  train loss 1.406  val macro-F1 0.224
+epoch 11  train loss 1.359  val macro-F1 0.232
+Early stopping: no val improvement for 5 epochs
+
+[4/24] bilstm {'lr': 0.001, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 1.981  val macro-F1 0.042
+epoch  2  train loss 1.912  val macro-F1 0.130
+epoch  3  train loss 1.832  val macro-F1 0.204
+epoch  4  train loss 1.751  val macro-F1 0.200
+epoch  5  train loss 1.688  val macro-F1 0.212
+epoch  6  train loss 1.614  val macro-F1 0.213
+epoch  7  train loss 1.581  val macro-F1 0.223
+epoch  8  train loss 1.517  val macro-F1 0.240
+epoch  9  train loss 1.466  val macro-F1 0.249
+epoch 10  train loss 1.452  val macro-F1 0.281
+epoch 11  train loss 1.406  val macro-F1 0.258
+epoch 12  train loss 1.353  val macro-F1 0.244
+epoch 13  train loss 1.352  val macro-F1 0.285
+epoch 14  train loss 1.328  val macro-F1 0.264
+epoch 15  train loss 1.256  val macro-F1 0.260
+epoch 16  train loss 1.209  val macro-F1 0.273
+epoch 17  train loss 1.173  val macro-F1 0.305
+epoch 18  train loss 1.126  val macro-F1 0.289
+epoch 19  train loss 1.124  val macro-F1 0.290
+epoch 20  train loss 1.065  val macro-F1 0.289
+epoch 21  train loss 1.039  val macro-F1 0.321
+epoch 22  train loss 0.975  val macro-F1 0.309
+epoch 23  train loss 0.954  val macro-F1 0.298
+epoch 24  train loss 0.928  val macro-F1 0.302
+epoch 25  train loss 0.874  val macro-F1 0.366
+epoch 26  train loss 0.857  val macro-F1 0.291
+epoch 27  train loss 0.800  val macro-F1 0.316
+epoch 28  train loss 0.787  val macro-F1 0.307
+epoch 29  train loss 0.762  val macro-F1 0.312
+epoch 30  train loss 0.715  val macro-F1 0.368
+epoch 31  train loss 0.671  val macro-F1 0.309
+epoch 32  train loss 0.663  val macro-F1 0.388
+epoch 33  train loss 0.649  val macro-F1 0.358
+epoch 34  train loss 0.603  val macro-F1 0.318
+epoch 35  train loss 0.617  val macro-F1 0.324
+epoch 36  train loss 0.555  val macro-F1 0.354
+epoch 37  train loss 0.538  val macro-F1 0.376
+Early stopping: no val improvement for 5 epochs
+
+[5/24] bilstm {'lr': 0.001, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 1.966  val macro-F1 0.044
+epoch  2  train loss 1.897  val macro-F1 0.154
+epoch  3  train loss 1.800  val macro-F1 0.169
+epoch  4  train loss 1.749  val macro-F1 0.200
+epoch  5  train loss 1.669  val macro-F1 0.203
+epoch  6  train loss 1.610  val macro-F1 0.213
+epoch  7  train loss 1.540  val macro-F1 0.216
+epoch  8  train loss 1.490  val macro-F1 0.264
+epoch  9  train loss 1.490  val macro-F1 0.244
+epoch 10  train loss 1.438  val macro-F1 0.259
+epoch 11  train loss 1.378  val macro-F1 0.268
+epoch 12  train loss 1.339  val macro-F1 0.335
+epoch 13  train loss 1.324  val macro-F1 0.343
+epoch 14  train loss 1.275  val macro-F1 0.332
+epoch 15  train loss 1.232  val macro-F1 0.337
+epoch 16  train loss 1.207  val macro-F1 0.343
+epoch 17  train loss 1.175  val macro-F1 0.354
+epoch 18  train loss 1.128  val macro-F1 0.348
+epoch 19  train loss 1.109  val macro-F1 0.356
+epoch 20  train loss 1.066  val macro-F1 0.413
+epoch 21  train loss 1.040  val macro-F1 0.370
+epoch 22  train loss 0.995  val macro-F1 0.380
+epoch 23  train loss 1.001  val macro-F1 0.351
+epoch 24  train loss 0.935  val macro-F1 0.375
+epoch 25  train loss 0.904  val macro-F1 0.340
+Early stopping: no val improvement for 5 epochs
+
+[6/24] bilstm {'lr': 0.001, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 1.966  val macro-F1 0.044
+epoch  2  train loss 1.898  val macro-F1 0.152
+epoch  3  train loss 1.804  val macro-F1 0.175
+epoch  4  train loss 1.750  val macro-F1 0.199
+epoch  5  train loss 1.695  val macro-F1 0.211
+epoch  6  train loss 1.652  val macro-F1 0.195
+epoch  7  train loss 1.576  val macro-F1 0.230
+epoch  8  train loss 1.568  val macro-F1 0.238
+epoch  9  train loss 1.504  val macro-F1 0.294
+epoch 10  train loss 1.472  val macro-F1 0.254
+epoch 11  train loss 1.432  val macro-F1 0.312
+epoch 12  train loss 1.384  val macro-F1 0.337
+epoch 13  train loss 1.382  val macro-F1 0.330
+epoch 14  train loss 1.334  val macro-F1 0.338
+epoch 15  train loss 1.289  val macro-F1 0.337
+epoch 16  train loss 1.262  val macro-F1 0.363
+epoch 17  train loss 1.249  val macro-F1 0.393
+epoch 18  train loss 1.192  val macro-F1 0.312
+epoch 19  train loss 1.149  val macro-F1 0.331
+epoch 20  train loss 1.140  val macro-F1 0.347
+epoch 21  train loss 1.142  val macro-F1 0.361
+epoch 22  train loss 1.078  val macro-F1 0.337
+Early stopping: no val improvement for 5 epochs
+
+[7/24] bilstm {'lr': 0.001, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 1.986  val macro-F1 0.041
+epoch  2  train loss 1.923  val macro-F1 0.112
+epoch  3  train loss 1.858  val macro-F1 0.134
+epoch  4  train loss 1.782  val macro-F1 0.193
+epoch  5  train loss 1.732  val macro-F1 0.215
+epoch  6  train loss 1.695  val macro-F1 0.202
+epoch  7  train loss 1.654  val macro-F1 0.221
+epoch  8  train loss 1.581  val macro-F1 0.237
+epoch  9  train loss 1.547  val macro-F1 0.232
+epoch 10  train loss 1.503  val macro-F1 0.245
+epoch 11  train loss 1.478  val macro-F1 0.266
+epoch 12  train loss 1.444  val macro-F1 0.278
+epoch 13  train loss 1.438  val macro-F1 0.259
+epoch 14  train loss 1.420  val macro-F1 0.267
+epoch 15  train loss 1.367  val macro-F1 0.292
+epoch 16  train loss 1.309  val macro-F1 0.271
+epoch 17  train loss 1.298  val macro-F1 0.342
+epoch 18  train loss 1.262  val macro-F1 0.277
+epoch 19  train loss 1.234  val macro-F1 0.330
+epoch 20  train loss 1.257  val macro-F1 0.344
+epoch 21  train loss 1.228  val macro-F1 0.299
+epoch 22  train loss 1.159  val macro-F1 0.300
+epoch 23  train loss 1.146  val macro-F1 0.343
+epoch 24  train loss 1.118  val macro-F1 0.372
+epoch 25  train loss 1.070  val macro-F1 0.290
+epoch 26  train loss 1.106  val macro-F1 0.338
+epoch 27  train loss 1.043  val macro-F1 0.340
+epoch 28  train loss 1.019  val macro-F1 0.356
+epoch 29  train loss 1.016  val macro-F1 0.375
+epoch 30  train loss 0.985  val macro-F1 0.368
+epoch 31  train loss 0.944  val macro-F1 0.327
+epoch 32  train loss 0.952  val macro-F1 0.323
+epoch 33  train loss 0.933  val macro-F1 0.343
+epoch 34  train loss 0.885  val macro-F1 0.364
+Early stopping: no val improvement for 5 epochs
+
+[8/24] bilstm {'lr': 0.001, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 1.986  val macro-F1 0.041
+epoch  2  train loss 1.924  val macro-F1 0.112
+epoch  3  train loss 1.858  val macro-F1 0.152
+epoch  4  train loss 1.785  val macro-F1 0.164
+epoch  5  train loss 1.722  val macro-F1 0.169
+epoch  6  train loss 1.692  val macro-F1 0.212
+epoch  7  train loss 1.652  val macro-F1 0.224
+epoch  8  train loss 1.578  val macro-F1 0.213
+epoch  9  train loss 1.550  val macro-F1 0.244
+epoch 10  train loss 1.500  val macro-F1 0.231
+epoch 11  train loss 1.476  val macro-F1 0.247
+epoch 12  train loss 1.434  val macro-F1 0.269
+epoch 13  train loss 1.423  val macro-F1 0.282
+epoch 14  train loss 1.424  val macro-F1 0.265
+epoch 15  train loss 1.371  val macro-F1 0.259
+epoch 16  train loss 1.333  val macro-F1 0.277
+epoch 17  train loss 1.289  val macro-F1 0.294
+epoch 18  train loss 1.293  val macro-F1 0.302
+epoch 19  train loss 1.253  val macro-F1 0.251
+epoch 20  train loss 1.286  val macro-F1 0.350
+epoch 21  train loss 1.242  val macro-F1 0.283
+epoch 22  train loss 1.180  val macro-F1 0.338
+epoch 23  train loss 1.201  val macro-F1 0.309
+epoch 24  train loss 1.157  val macro-F1 0.323
+epoch 25  train loss 1.122  val macro-F1 0.291
+Early stopping: no val improvement for 5 epochs
+
+[9/24] bilstm {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 1.947  val macro-F1 0.053
+epoch  2  train loss 1.823  val macro-F1 0.207
+epoch  3  train loss 1.647  val macro-F1 0.253
+epoch  4  train loss 1.554  val macro-F1 0.306
+epoch  5  train loss 1.420  val macro-F1 0.328
+epoch  6  train loss 1.313  val macro-F1 0.391
+epoch  7  train loss 1.190  val macro-F1 0.357
+epoch  8  train loss 1.067  val macro-F1 0.367
+epoch  9  train loss 1.030  val macro-F1 0.379
+epoch 10  train loss 0.884  val macro-F1 0.403
+epoch 11  train loss 0.800  val macro-F1 0.392
+epoch 12  train loss 0.696  val macro-F1 0.367
+epoch 13  train loss 0.658  val macro-F1 0.414
+epoch 14  train loss 0.522  val macro-F1 0.394
+epoch 15  train loss 0.464  val macro-F1 0.405
+epoch 16  train loss 0.453  val macro-F1 0.366
+epoch 17  train loss 0.364  val macro-F1 0.407
+epoch 18  train loss 0.316  val macro-F1 0.397
+Early stopping: no val improvement for 5 epochs
+
+[10/24] bilstm {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 1.947  val macro-F1 0.053
+epoch  2  train loss 1.826  val macro-F1 0.222
+epoch  3  train loss 1.656  val macro-F1 0.268
+epoch  4  train loss 1.568  val macro-F1 0.315
+epoch  5  train loss 1.448  val macro-F1 0.313
+epoch  6  train loss 1.353  val macro-F1 0.390
+epoch  7  train loss 1.243  val macro-F1 0.373
+epoch  8  train loss 1.154  val macro-F1 0.364
+epoch  9  train loss 1.091  val macro-F1 0.387
+epoch 10  train loss 0.983  val macro-F1 0.403
+epoch 11  train loss 0.861  val macro-F1 0.381
+epoch 12  train loss 0.788  val macro-F1 0.350
+epoch 13  train loss 0.752  val macro-F1 0.353
+epoch 14  train loss 0.633  val macro-F1 0.405
+epoch 15  train loss 0.575  val macro-F1 0.397
+epoch 16  train loss 0.501  val macro-F1 0.425
+epoch 17  train loss 0.449  val macro-F1 0.381
+epoch 18  train loss 0.431  val macro-F1 0.404
+epoch 19  train loss 0.379  val macro-F1 0.378
+epoch 20  train loss 0.384  val macro-F1 0.346
+epoch 21  train loss 0.326  val macro-F1 0.407
+Early stopping: no val improvement for 5 epochs
+
+[11/24] bilstm {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 1.961  val macro-F1 0.049
+epoch  2  train loss 1.846  val macro-F1 0.214
+epoch  3  train loss 1.715  val macro-F1 0.230
+epoch  4  train loss 1.592  val macro-F1 0.225
+epoch  5  train loss 1.482  val macro-F1 0.269
+epoch  6  train loss 1.421  val macro-F1 0.242
+epoch  7  train loss 1.322  val macro-F1 0.295
+epoch  8  train loss 1.220  val macro-F1 0.351
+epoch  9  train loss 1.149  val macro-F1 0.375
+epoch 10  train loss 1.091  val macro-F1 0.370
+epoch 11  train loss 0.983  val macro-F1 0.314
+epoch 12  train loss 0.905  val macro-F1 0.353
+epoch 13  train loss 0.857  val macro-F1 0.296
+epoch 14  train loss 0.794  val macro-F1 0.297
+Early stopping: no val improvement for 5 epochs
+
+[12/24] bilstm {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 1.961  val macro-F1 0.049
+epoch  2  train loss 1.846  val macro-F1 0.219
+epoch  3  train loss 1.711  val macro-F1 0.215
+epoch  4  train loss 1.603  val macro-F1 0.235
+epoch  5  train loss 1.493  val macro-F1 0.220
+epoch  6  train loss 1.430  val macro-F1 0.266
+epoch  7  train loss 1.332  val macro-F1 0.377
+epoch  8  train loss 1.249  val macro-F1 0.342
+epoch  9  train loss 1.177  val macro-F1 0.348
+epoch 10  train loss 1.131  val macro-F1 0.314
+epoch 11  train loss 1.055  val macro-F1 0.372
+epoch 12  train loss 0.954  val macro-F1 0.376
+Early stopping: no val improvement for 5 epochs
+
+[13/24] bilstm {'lr': 0.003, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 1.950  val macro-F1 0.049
+epoch  2  train loss 1.846  val macro-F1 0.206
+epoch  3  train loss 1.692  val macro-F1 0.224
+epoch  4  train loss 1.604  val macro-F1 0.248
+epoch  5  train loss 1.515  val macro-F1 0.274
+epoch  6  train loss 1.457  val macro-F1 0.311
+epoch  7  train loss 1.364  val macro-F1 0.369
+epoch  8  train loss 1.303  val macro-F1 0.351
+epoch  9  train loss 1.264  val macro-F1 0.406
+epoch 10  train loss 1.205  val macro-F1 0.401
+epoch 11  train loss 1.149  val macro-F1 0.388
+epoch 12  train loss 1.102  val macro-F1 0.378
+epoch 13  train loss 1.075  val macro-F1 0.372
+epoch 14  train loss 1.008  val macro-F1 0.372
+Early stopping: no val improvement for 5 epochs
+
+[14/24] bilstm {'lr': 0.003, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 1.950  val macro-F1 0.049
+epoch  2  train loss 1.847  val macro-F1 0.218
+epoch  3  train loss 1.699  val macro-F1 0.184
+epoch  4  train loss 1.625  val macro-F1 0.230
+epoch  5  train loss 1.537  val macro-F1 0.283
+epoch  6  train loss 1.480  val macro-F1 0.315
+epoch  7  train loss 1.380  val macro-F1 0.364
+epoch  8  train loss 1.325  val macro-F1 0.358
+epoch  9  train loss 1.304  val macro-F1 0.391
+epoch 10  train loss 1.247  val macro-F1 0.422
+epoch 11  train loss 1.196  val macro-F1 0.392
+epoch 12  train loss 1.144  val macro-F1 0.377
+epoch 13  train loss 1.144  val macro-F1 0.400
+epoch 14  train loss 1.072  val macro-F1 0.389
+epoch 15  train loss 1.031  val macro-F1 0.393
+Early stopping: no val improvement for 5 epochs
+
+[15/24] bilstm {'lr': 0.003, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 1.966  val macro-F1 0.042
+epoch  2  train loss 1.871  val macro-F1 0.199
+epoch  3  train loss 1.780  val macro-F1 0.220
+epoch  4  train loss 1.671  val macro-F1 0.248
+epoch  5  train loss 1.590  val macro-F1 0.224
+epoch  6  train loss 1.503  val macro-F1 0.244
+epoch  7  train loss 1.450  val macro-F1 0.244
+epoch  8  train loss 1.380  val macro-F1 0.269
+epoch  9  train loss 1.344  val macro-F1 0.313
+epoch 10  train loss 1.288  val macro-F1 0.288
+epoch 11  train loss 1.246  val macro-F1 0.256
+epoch 12  train loss 1.195  val macro-F1 0.353
+epoch 13  train loss 1.173  val macro-F1 0.318
+epoch 14  train loss 1.139  val macro-F1 0.351
+epoch 15  train loss 1.071  val macro-F1 0.341
+epoch 16  train loss 1.062  val macro-F1 0.379
+epoch 17  train loss 0.976  val macro-F1 0.357
+epoch 18  train loss 0.957  val macro-F1 0.346
+epoch 19  train loss 0.929  val macro-F1 0.342
+epoch 20  train loss 0.954  val macro-F1 0.341
+epoch 21  train loss 0.899  val macro-F1 0.356
+Early stopping: no val improvement for 5 epochs
+
+[16/24] bilstm {'lr': 0.003, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 1.966  val macro-F1 0.042
+epoch  2  train loss 1.871  val macro-F1 0.200
+epoch  3  train loss 1.779  val macro-F1 0.232
+epoch  4  train loss 1.673  val macro-F1 0.220
+epoch  5  train loss 1.580  val macro-F1 0.264
+epoch  6  train loss 1.514  val macro-F1 0.248
+epoch  7  train loss 1.453  val macro-F1 0.264
+epoch  8  train loss 1.390  val macro-F1 0.254
+epoch  9  train loss 1.345  val macro-F1 0.270
+epoch 10  train loss 1.312  val macro-F1 0.289
+epoch 11  train loss 1.282  val macro-F1 0.261
+epoch 12  train loss 1.216  val macro-F1 0.327
+epoch 13  train loss 1.217  val macro-F1 0.262
+epoch 14  train loss 1.176  val macro-F1 0.271
+epoch 15  train loss 1.101  val macro-F1 0.316
+epoch 16  train loss 1.054  val macro-F1 0.381
+epoch 17  train loss 1.020  val macro-F1 0.355
+epoch 18  train loss 0.993  val macro-F1 0.375
+epoch 19  train loss 0.954  val macro-F1 0.355
+epoch 20  train loss 0.957  val macro-F1 0.358
+epoch 21  train loss 0.942  val macro-F1 0.380
+Early stopping: no val improvement for 5 epochs
+
+[17/24] bilstm {'lr': 0.0003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 2.011  val macro-F1 0.052
+epoch  2  train loss 1.937  val macro-F1 0.079
+epoch  3  train loss 1.899  val macro-F1 0.143
+epoch  4  train loss 1.853  val macro-F1 0.142
+epoch  5  train loss 1.794  val macro-F1 0.176
+epoch  6  train loss 1.733  val macro-F1 0.211
+epoch  7  train loss 1.664  val macro-F1 0.215
+epoch  8  train loss 1.645  val macro-F1 0.210
+epoch  9  train loss 1.611  val macro-F1 0.227
+epoch 10  train loss 1.585  val macro-F1 0.231
+epoch 11  train loss 1.565  val macro-F1 0.229
+epoch 12  train loss 1.513  val macro-F1 0.238
+epoch 13  train loss 1.504  val macro-F1 0.264
+epoch 14  train loss 1.457  val macro-F1 0.256
+epoch 15  train loss 1.433  val macro-F1 0.264
+epoch 16  train loss 1.411  val macro-F1 0.273
+epoch 17  train loss 1.382  val macro-F1 0.255
+epoch 18  train loss 1.382  val macro-F1 0.229
+epoch 19  train loss 1.357  val macro-F1 0.267
+epoch 20  train loss 1.314  val macro-F1 0.238
+epoch 21  train loss 1.330  val macro-F1 0.234
+Early stopping: no val improvement for 5 epochs
+
+[18/24] bilstm {'lr': 0.0003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 2.011  val macro-F1 0.052
+epoch  2  train loss 1.937  val macro-F1 0.079
+epoch  3  train loss 1.899  val macro-F1 0.146
+epoch  4  train loss 1.855  val macro-F1 0.142
+epoch  5  train loss 1.795  val macro-F1 0.178
+epoch  6  train loss 1.749  val macro-F1 0.171
+epoch  7  train loss 1.678  val macro-F1 0.198
+epoch  8  train loss 1.662  val macro-F1 0.215
+epoch  9  train loss 1.612  val macro-F1 0.216
+epoch 10  train loss 1.584  val macro-F1 0.239
+epoch 11  train loss 1.560  val macro-F1 0.242
+epoch 12  train loss 1.522  val macro-F1 0.210
+epoch 13  train loss 1.501  val macro-F1 0.247
+epoch 14  train loss 1.471  val macro-F1 0.253
+epoch 15  train loss 1.442  val macro-F1 0.265
+epoch 16  train loss 1.431  val macro-F1 0.279
+epoch 17  train loss 1.388  val macro-F1 0.247
+epoch 18  train loss 1.408  val macro-F1 0.280
+epoch 19  train loss 1.345  val macro-F1 0.251
+epoch 20  train loss 1.312  val macro-F1 0.259
+epoch 21  train loss 1.361  val macro-F1 0.275
+epoch 22  train loss 1.278  val macro-F1 0.260
+epoch 23  train loss 1.266  val macro-F1 0.261
+Early stopping: no val improvement for 5 epochs
+
+[19/24] bilstm {'lr': 0.0003, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 2.051  val macro-F1 0.058
+epoch  2  train loss 1.955  val macro-F1 0.057
+epoch  3  train loss 1.936  val macro-F1 0.078
+epoch  4  train loss 1.905  val macro-F1 0.111
+epoch  5  train loss 1.878  val macro-F1 0.140
+epoch  6  train loss 1.815  val macro-F1 0.148
+epoch  7  train loss 1.791  val macro-F1 0.141
+epoch  8  train loss 1.760  val macro-F1 0.168
+epoch  9  train loss 1.725  val macro-F1 0.209
+epoch 10  train loss 1.708  val macro-F1 0.206
+epoch 11  train loss 1.695  val macro-F1 0.219
+epoch 12  train loss 1.638  val macro-F1 0.212
+epoch 13  train loss 1.645  val macro-F1 0.228
+epoch 14  train loss 1.607  val macro-F1 0.239
+epoch 15  train loss 1.583  val macro-F1 0.237
+epoch 16  train loss 1.545  val macro-F1 0.240
+epoch 17  train loss 1.537  val macro-F1 0.254
+epoch 18  train loss 1.511  val macro-F1 0.221
+epoch 19  train loss 1.518  val macro-F1 0.244
+epoch 20  train loss 1.486  val macro-F1 0.234
+epoch 21  train loss 1.453  val macro-F1 0.243
+epoch 22  train loss 1.421  val macro-F1 0.249
+Early stopping: no val improvement for 5 epochs
+
+[20/24] bilstm {'lr': 0.0003, 'dropout': 0.3, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 2.051  val macro-F1 0.058
+epoch  2  train loss 1.955  val macro-F1 0.057
+epoch  3  train loss 1.936  val macro-F1 0.077
+epoch  4  train loss 1.905  val macro-F1 0.107
+epoch  5  train loss 1.879  val macro-F1 0.141
+epoch  6  train loss 1.816  val macro-F1 0.150
+epoch  7  train loss 1.789  val macro-F1 0.151
+epoch  8  train loss 1.750  val macro-F1 0.217
+epoch  9  train loss 1.712  val macro-F1 0.215
+epoch 10  train loss 1.702  val macro-F1 0.187
+epoch 11  train loss 1.686  val macro-F1 0.230
+epoch 12  train loss 1.631  val macro-F1 0.227
+epoch 13  train loss 1.626  val macro-F1 0.220
+epoch 14  train loss 1.605  val macro-F1 0.231
+epoch 15  train loss 1.575  val macro-F1 0.208
+epoch 16  train loss 1.544  val macro-F1 0.250
+epoch 17  train loss 1.502  val macro-F1 0.224
+epoch 18  train loss 1.514  val macro-F1 0.267
+epoch 19  train loss 1.497  val macro-F1 0.207
+epoch 20  train loss 1.489  val macro-F1 0.252
+epoch 21  train loss 1.462  val macro-F1 0.233
+epoch 22  train loss 1.429  val macro-F1 0.243
+epoch 23  train loss 1.428  val macro-F1 0.253
+Early stopping: no val improvement for 5 epochs
+
+[21/24] bilstm {'lr': 0.0003, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0}
+trainable weights: 441,619
+epoch  1  train loss 2.017  val macro-F1 0.052
+epoch  2  train loss 1.940  val macro-F1 0.068
+epoch  3  train loss 1.908  val macro-F1 0.138
+epoch  4  train loss 1.873  val macro-F1 0.134
+epoch  5  train loss 1.825  val macro-F1 0.127
+epoch  6  train loss 1.784  val macro-F1 0.166
+epoch  7  train loss 1.718  val macro-F1 0.179
+epoch  8  train loss 1.715  val macro-F1 0.210
+epoch  9  train loss 1.669  val macro-F1 0.200
+epoch 10  train loss 1.639  val macro-F1 0.191
+epoch 11  train loss 1.616  val macro-F1 0.194
+epoch 12  train loss 1.581  val macro-F1 0.187
+epoch 13  train loss 1.571  val macro-F1 0.228
+epoch 14  train loss 1.542  val macro-F1 0.243
+epoch 15  train loss 1.519  val macro-F1 0.233
+epoch 16  train loss 1.493  val macro-F1 0.244
+epoch 17  train loss 1.488  val macro-F1 0.243
+epoch 18  train loss 1.472  val macro-F1 0.236
+epoch 19  train loss 1.437  val macro-F1 0.234
+epoch 20  train loss 1.427  val macro-F1 0.267
+epoch 21  train loss 1.407  val macro-F1 0.248
+epoch 22  train loss 1.382  val macro-F1 0.274
+epoch 23  train loss 1.379  val macro-F1 0.254
+epoch 24  train loss 1.377  val macro-F1 0.272
+epoch 25  train loss 1.342  val macro-F1 0.296
+epoch 26  train loss 1.315  val macro-F1 0.263
+epoch 27  train loss 1.304  val macro-F1 0.297
+epoch 28  train loss 1.326  val macro-F1 0.286
+epoch 29  train loss 1.326  val macro-F1 0.276
+epoch 30  train loss 1.289  val macro-F1 0.340
+epoch 31  train loss 1.277  val macro-F1 0.272
+epoch 32  train loss 1.257  val macro-F1 0.280
+epoch 33  train loss 1.226  val macro-F1 0.335
+epoch 34  train loss 1.209  val macro-F1 0.316
+epoch 35  train loss 1.200  val macro-F1 0.283
+Early stopping: no val improvement for 5 epochs
+
+[22/24] bilstm {'lr': 0.0003, 'dropout': 0.5, 'hidden_size': 128, 'weight_decay': 0.0001}
+trainable weights: 441,619
+epoch  1  train loss 2.017  val macro-F1 0.052
+epoch  2  train loss 1.940  val macro-F1 0.069
+epoch  3  train loss 1.908  val macro-F1 0.133
+epoch  4  train loss 1.874  val macro-F1 0.135
+epoch  5  train loss 1.826  val macro-F1 0.159
+epoch  6  train loss 1.783  val macro-F1 0.160
+epoch  7  train loss 1.719  val macro-F1 0.144
+epoch  8  train loss 1.685  val macro-F1 0.170
+epoch  9  train loss 1.669  val macro-F1 0.215
+epoch 10  train loss 1.636  val macro-F1 0.192
+epoch 11  train loss 1.624  val macro-F1 0.205
+epoch 12  train loss 1.578  val macro-F1 0.219
+epoch 13  train loss 1.571  val macro-F1 0.213
+epoch 14  train loss 1.548  val macro-F1 0.226
+epoch 15  train loss 1.522  val macro-F1 0.209
+epoch 16  train loss 1.486  val macro-F1 0.251
+epoch 17  train loss 1.475  val macro-F1 0.256
+epoch 18  train loss 1.471  val macro-F1 0.279
+epoch 19  train loss 1.426  val macro-F1 0.246
+epoch 20  train loss 1.425  val macro-F1 0.262
+epoch 21  train loss 1.413  val macro-F1 0.257
+epoch 22  train loss 1.382  val macro-F1 0.255
+epoch 23  train loss 1.378  val macro-F1 0.255
+Early stopping: no val improvement for 5 epochs
+
+[23/24] bilstm {'lr': 0.0003, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0}
+trainable weights: 188,051
+epoch  1  train loss 2.060  val macro-F1 0.057
+epoch  2  train loss 1.959  val macro-F1 0.055
+epoch  3  train loss 1.941  val macro-F1 0.074
+epoch  4  train loss 1.915  val macro-F1 0.077
+epoch  5  train loss 1.902  val macro-F1 0.116
+epoch  6  train loss 1.855  val macro-F1 0.139
+epoch  7  train loss 1.831  val macro-F1 0.124
+epoch  8  train loss 1.792  val macro-F1 0.170
+epoch  9  train loss 1.752  val macro-F1 0.207
+epoch 10  train loss 1.742  val macro-F1 0.169
+epoch 11  train loss 1.736  val macro-F1 0.187
+epoch 12  train loss 1.693  val macro-F1 0.200
+epoch 13  train loss 1.680  val macro-F1 0.198
+epoch 14  train loss 1.666  val macro-F1 0.191
+Early stopping: no val improvement for 5 epochs
+
+[24/24] bilstm {'lr': 0.0003, 'dropout': 0.5, 'hidden_size': 64, 'weight_decay': 0.0001}
+trainable weights: 188,051
+epoch  1  train loss 2.060  val macro-F1 0.057
+epoch  2  train loss 1.959  val macro-F1 0.055
+epoch  3  train loss 1.942  val macro-F1 0.074
+epoch  4  train loss 1.915  val macro-F1 0.077
+epoch  5  train loss 1.903  val macro-F1 0.114
+epoch  6  train loss 1.856  val macro-F1 0.135
+epoch  7  train loss 1.830  val macro-F1 0.113
+epoch  8  train loss 1.790  val macro-F1 0.180
+epoch  9  train loss 1.749  val macro-F1 0.199
+epoch 10  train loss 1.738  val macro-F1 0.185
+epoch 11  train loss 1.729  val macro-F1 0.188
+epoch 12  train loss 1.683  val macro-F1 0.213
+epoch 13  train loss 1.678  val macro-F1 0.190
+epoch 14  train loss 1.658  val macro-F1 0.182
+epoch 15  train loss 1.650  val macro-F1 0.170
+epoch 16  train loss 1.607  val macro-F1 0.212
+epoch 17  train loss 1.580  val macro-F1 0.218
+epoch 18  train loss 1.598  val macro-F1 0.213
+epoch 19  train loss 1.565  val macro-F1 0.221
+epoch 20  train loss 1.582  val macro-F1 0.235
+epoch 21  train loss 1.537  val macro-F1 0.221
+epoch 22  train loss 1.530  val macro-F1 0.245
+epoch 23  train loss 1.511  val macro-F1 0.239
+epoch 24  train loss 1.514  val macro-F1 0.232
+epoch 25  train loss 1.469  val macro-F1 0.258
+epoch 26  train loss 1.476  val macro-F1 0.230
+epoch 27  train loss 1.454  val macro-F1 0.242
+epoch 28  train loss 1.466  val macro-F1 0.231
+epoch 29  train loss 1.461  val macro-F1 0.242
+epoch 30  train loss 1.440  val macro-F1 0.245
+Early stopping: no val improvement for 5 epochs
+
+Best for bilstm: {'lr': 0.003, 'dropout': 0.3, 'hidden_size': 128, 'weight_decay': 0.0001} (val macro-F1 0.425)
